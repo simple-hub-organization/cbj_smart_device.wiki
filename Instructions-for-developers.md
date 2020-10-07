@@ -29,7 +29,7 @@ In the terminal do the following
 
 `cd SmartDeviceDart`
 
-`../dart-sdk/bin/pub get`
+`../dart-sdk/bin/pub get --no-precompile`
 
 `cd ..`
 
