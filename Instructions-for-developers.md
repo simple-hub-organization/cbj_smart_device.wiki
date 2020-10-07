@@ -36,4 +36,4 @@ In the terminal do the following
 
 5. Now we can run our software 
 
-`sudo dart-sdk/bin/dart SmartDeviceDart/bin/main.dart`
+`sudo dart-sdk/bin/dart SmartDeviceDart/bin/main.dart .`
