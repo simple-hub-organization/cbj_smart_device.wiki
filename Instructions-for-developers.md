@@ -11,8 +11,9 @@ In the terminal do the following
 
 `cd CBJ_Smart-Device`
 
-2. Run the scripts to download dartsdk zip for your CPU architecture, extract it, and delete the zip
+2. Install zip, Run the scripts to download dartsdk zip for your CPU architecture, extract it, and delete the zip
 
+`sudo apt install zip`
 
 `./scripts/bashScripts/dartSdkDownload.sh`
 
@@ -20,7 +21,7 @@ In the terminal do the following
 
 `rm dartsdk-*.zip`
 
-2. (2.5) If you want that the code to interact with you device pins you need to run the `compileAllCFiles.sh` script with that command (check that your device is supported, if not the program will not interact with your device pins when running). 
+2. (2.5) If you want that the code to interact with you device pins you need to run the `compileAllCFiles.sh` script with that command (check that your device is supported, if not the program will not interact with your device pins when running)
 
 `./scripts/bashScripts/compileAllCFiles.sh`
 
