@@ -11,10 +11,28 @@ In the terminal do the following
 
 `cd CBJ_Smart-Device`
 
-2. Run the scripts to download dartsdk zip for your CPU architecture , and extract it
+2. Run the scripts to download dartsdk zip for your CPU architecture, extract it, and delete the zip
 
 
 `./scripts/bashScripts/dartSdkDownload.sh`
 
 `unzip dartsdk-*.zip`
 
+`rm dartsdk-*.zip`
+
+2. (2.5) If you want that the code to interact with you device pins you need to run the `compileAllCFiles.sh` script with that command (check that your device is supported, if not the program will not interact with your device pins when running). 
+
+`./scripts/bashScripts/compileAllCFiles.sh`
+
+4. Get all the dependency's of the software run this commands
+
+`cd SmartDeviceDart`
+
+`../dart-sdk/bin/pub get`
+
+`cd ..`
+
+
+5. Now we can run the our software 
+
+`sudo dart-sdk/bin/dart SmartDeviceDart/bin/main.dart`
