@@ -34,6 +34,6 @@ In the terminal do the following
 `cd ..`
 
 
-5. Now we can run our software 
+5. Now that everything is ready all that is left to do is run our software
 
 `sudo dart-sdk/bin/dart SmartDeviceDart/bin/main.dart .`
